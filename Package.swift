@@ -49,7 +49,7 @@ let package = Package(
       name: "MyTargetAdapter",
       url:
         "https://dl.google.com/googleadmobadssdk/mediation/ios/mytarget/MyTargetAdapter-5.48.0.0.zip",
-      checksum: "08766820a1a215a3c8ca0bf20e7f866c61cd50a3bb5047f00be55a97f4362553"
+      checksum: "816e6f683deb59ef2aee31024d9d926d3c111c066c12eb785f066dd9915d4882"
     ),
   ]
 )
